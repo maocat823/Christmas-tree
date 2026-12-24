@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 160" stroke="none">
+  <defs>
+    <linearGradient id="satin" x1="0" y1="0" x2="1" y2=".14">
+      <stop stop-color="#bc651d"/><stop offset=".23" stop-color="#f4ac32"/><stop offset=".6" stop-color="#fffacf"/><stop offset=".82" stop-color="#f9c657"/><stop offset="1" stop-color="#e39422"/>
+    </linearGradient>
+    <linearGradient id="wine" x1="0" y1="0" x2=".5" y2="1">
+      <stop stop-color="#8b101e"/><stop offset=".23" stop-color="#df2721"/><stop offset=".92" stop-color="#9b0a20"/><stop offset="1" stop-color="#610e15"/>
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2=".3" y2="1">
+      <stop stop-color="#c37b2d"/><stop offset=".37" stop-color="#fff4cb"/><stop offset=".94" stop-color="#ffc568"/><stop offset="1" stop-color="#9f4b0a"/>
+    </linearGradient>
+    <g id="box">
+      <path d="M2 41 80 46 80 113 2 106Z"/>
+      <path d="M80 46 106 36 106 103 80 113Z"/>
+      <path d="M80 46 106 36 106 103 80 113Z" fill="#4b0b12" opacity=".54"/>
+      <path d="M0 34 28 24 109 28 81 40Z" fill="#ffce82"/>
+      <path d="M0 34 81 40 81 54 0 48Z" stroke="#ffa34b" stroke-width="1"/>
+      <path d="M81 40 109 28 109 42 81 54Z" fill="#8b2916"/>
+      <path d="M2 49 80 55 80 60 2 53Z" fill="#51040d" opacity=".28"/>
+      <path d="M33 36 60 26 73 26 47 37V110L33 109Z" fill="url(#satin)"/>
+      <path d="M13 29 92 35 92 108 98 106 98 33 21 27Z" fill="url(#satin)"/>
+      <path d="M41 32Q26 30 19 43L25 40 28 44Q30 34 50 33Q59 34 65 49L68 42 74 45Q68 32 53 30Z" fill="url(#satin)"/>
+      <path id="loop" fill-rule="evenodd" fill="url(#satin)" stroke="#ffe9a1" d="M51 32C38 3 10 3 18 23Q26 34 51 32ZM45 29C39 21 24 11 23 19Q23 25 45 29Z"/>
+      <use href="#loop" transform="translate(100 0) scale(-1 1)"/>
+      <rect x="44" y="23" width="13" height="11" rx="4" fill="url(#satin)"/>
+    </g>
+  </defs>
+  <g fill="url(#wine)">
+    <use href="#box" transform="translate(12 16) scale(.86 .89)"/>
+    <use href="#box" transform="translate(643 20) scale(-.93 .94)"/>
+    <use href="#box" transform="translate(408 65) scale(.7 .7)"/>
+  </g>
+  <g fill="url(#ivory)">
+    <use href="#box" transform="translate(143 58) scale(-.65 .64)"/>
+    <use href="#box" transform="translate(631 49) scale(.63 .67)"/>
+    <use href="#box" transform="translate(477 51) scale(.48 .73)"/>
+  </g>
+</svg>
+
